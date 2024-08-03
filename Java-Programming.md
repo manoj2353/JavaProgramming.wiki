@@ -14,5 +14,5 @@ Welcome to the JavaProgramming wiki!
     }
   -> If you try to create an instance of this class like the following line you will get an error:
         Book new_novel=new Book(); 
-##3. Method Overriding: 
+## 3. Method Overriding: 
     Note:When overriding a method, you should precede it with the @Override annotation. The parameter(s) and return type of an overridden method must be exactly the same as those of the method inherited from the supertype.
