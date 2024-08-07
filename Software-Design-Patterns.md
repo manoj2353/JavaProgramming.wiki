@@ -10,17 +10,17 @@
        5.Enum Singleton
        import java.io.Serializable;
 
-public class SingletonPattern implements Cloneable,Serializable {
+ public class SingletonPattern implements Cloneable,Serializable {
 
-private static SingletonPattern objSingletonPattern = null;
+ private static SingletonPattern objSingletonPattern = null;
 
-private SingletonPattern(){
+ private SingletonPattern(){
 	if(objSingletonPattern != null){
 		throw new RuntimeException("Do not try to break the Singleton class");
 	}
-}
+ }
 
-public static SingletonPattern getInstance(){
+ public static SingletonPattern getInstance(){
 	
     if (null == objSingletonPattern) {
         // block so other threads cannot come into while initialize
@@ -33,23 +33,23 @@ public static SingletonPattern getInstance(){
     }
 	return objSingletonPattern;
 
-}
+ }
 
-//This method is called immediately after an object of this class is deserialized.
-protected Object readResolve() {
+ //This method is called immediately after an object of this class is deserialized.
+ protected Object readResolve() {
  // Instead of the object we�re on, return the class variable singleton
  return objSingletonPattern;
-}
+ }
 
-public Object clone() throws CloneNotSupportedException {
+ public Object clone() throws CloneNotSupportedException {
 	   throw new CloneNotSupportedException();
 	}
 
-public static void main(String[] args)
-{
+ public static void main(String[] args)
+ {
     SingletonPattern.getInstance();	
-}
+ }
 
-}
+ }
 
-}
+ }
