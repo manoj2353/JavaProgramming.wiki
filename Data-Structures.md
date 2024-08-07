@@ -3,8 +3,8 @@ Java provides a rich collection of data structures, each serving different purpo
 
 ## 1. Arrays
 An array is a basic data structure that can store a fixed-size sequential collection of elements of the same type.
-> > > int[] intArray = {1, 2, 3, 4, 5};
-> > > String[] stringArray = {"Java", "Python", "C++"};
+>  int[] intArray = {1, 2, 3, 4, 5};   
+>  String[] stringArray = {"Java", "Python", "C++"};
 ## 2. ArrayList
 ArrayList is a resizable array implementation of the List interface. It allows dynamic resizing and provides methods to manipulate the size of the array.
 
