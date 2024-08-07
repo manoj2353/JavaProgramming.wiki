@@ -13,9 +13,10 @@
 
 ## Key Points
 ### 1.Execution Timing:
-Static blocks are executed when the class is first loaded by the JVM. This happens before any static methods or variables are accessed. **2.Multiple Static Blocks:**
-        If a class has multiple static blocks, they are executed in the order they appear in the class.
-**3.Initialization of Static Variables: **
-        Static blocks are commonly used for complex initialization of static variables that cannot be done in a single line of code. 
-**4.Exception Handling: **
-        Static blocks can contain exception handling code. If an exception is thrown in a static block, it can prevent the class from being loaded.
+Static blocks are executed when the class is first loaded by the JVM. This happens before any static methods or variables are accessed. 
+### 2.Multiple Static Blocks:
+If a class has multiple static blocks, they are executed in the order they appear in the class.
+### 3.Initialization of Static Variables: 
+Static blocks are commonly used for complex initialization of static variables that cannot be done in a single line of code. 
+### 4.Exception Handling:
+Static blocks can contain exception handling code. If an exception is thrown in a static block, it can prevent the class from being loaded.
