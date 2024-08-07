@@ -8,12 +8,12 @@ An array is a basic data structure that can store a fixed-size sequential collec
 ## 2. ArrayList
 ArrayList is a resizable array implementation of the List interface. It allows dynamic resizing and provides methods to manipulate the size of the array.
 
-import java.util.ArrayList;
-ArrayList<Integer> arrayList = new ArrayList<>();
-arrayList.add(1);
-arrayList.add(2);
-arrayList.add(3);
-System.out.println(arrayList);  // Output: [1, 2, 3]
+> import java.util.ArrayList; 
+> ArrayList<Integer> arrayList = new ArrayList<>();  
+> arrayList.add(1);  
+> arrayList.add(2);  
+> arrayList.add(3);  
+> System.out.println(arrayList);  // Output: [1, 2, 3]  
 ## 3. LinkedList
 LinkedList implements both the List and Deque interfaces. It is a doubly-linked list and allows for constant-time insertions or removals.
 
