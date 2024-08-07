@@ -5,11 +5,11 @@
 ## Syntax of Static Block
   A static block is defined using the static keyword followed by a block of code enclosed in curly braces {}. Multiple static
   blocks are allowed, and they are executed in the order they appear in the class.
-   public class MyClass {
-    static {
-        // Code to be executed when the class is loaded
-    }
-   }
+         public class MyClass {
+         static {
+          // Code to be executed when the class is loaded
+           }
+          }
 
 ## Key Points
 ### 1.Execution Timing:
