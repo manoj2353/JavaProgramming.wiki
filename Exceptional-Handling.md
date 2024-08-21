@@ -10,7 +10,8 @@ Java provides exceptional handling to handle the exceptions we get in the code.
 3. Finally { when we want to run any mandatory instructions at any time irrespective of the exceptions we put that piece of code in the finally block}
 4. Throws – Throws is used to declare the exceptions
 5. Throw – throw is used to throw the exception and handle that exception in the catch block.
- There are two types of exceptions:
+ 
+There are two types of exceptions:
 ## 1.Checked Exceptions: 
 Checked exceptions are those Compile time exceptions which occur at compile time.
 
