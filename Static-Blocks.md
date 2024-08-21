@@ -4,7 +4,7 @@
    and execute any setup code that needs to run before the class can be used.
 
 
-****NOTES **** :Static is aligned with class and we can call static blocks and static methods with the help of class name. Static methods are used when there is utility of particular operation again and again we can define static methods and use them where ever we require those. Static methods cannot be override even though we can create the static method  in the child class but it is aligned with the sub class only.
+**NOTES **:Static is aligned with class and we can call static blocks and static methods with the help of class name. Static methods are used when there is utility of particular operation again and again we can define static methods and use them where ever we require those. Static methods cannot be override even though we can create the static method  in the child class but it is aligned with the sub class only.
 
 ## Syntax of Static Block
   A static block is defined using the static keyword followed by a block of code enclosed in curly braces {}. Multiple static
