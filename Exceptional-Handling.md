@@ -1,5 +1,6 @@
 Exception handling is the process of responding to the occurrence, during computation, of exceptions.
-  -> Java has built-in mechanism to handle exceptions. Using the try statement we can test a block of code for errors. The catch block contains the code that says what to do if exception occurs.
+
+Java has built-in mechanism to handle exceptions. Using the try statement we can test a block of code for errors. The catch block contains the code that says what to do if exception occurs.
 
 
 # Exceptional Handling:
