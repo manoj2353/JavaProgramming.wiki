@@ -13,7 +13,9 @@ Java provides exceptional handling to handle the exceptions we get in the code.
  There are two types of exceptions:
 ## 1.Checked Exceptions: 
 Checked exceptions are those Compile time exceptions which occur at compile time.
+
 Eg: File not found Exception, SQL Exceptions 
 ## 2.Unchecked Exceptions: 
 Unchecked exceptions are those exceptions which occur at run time.
+
 Eg: Null pointer Exception, Array index out of bound exception, Arithmetic Exceptions.
