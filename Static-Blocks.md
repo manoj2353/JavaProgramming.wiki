@@ -11,6 +11,8 @@
            }
           }
 
+****NOTES ****:Static is aligned with class and we can call static blocks and static methods with the help of class name. Static methods are used when there is utility of particular operation again and again we can define static methods and use them where ever we require those. Static methods cannot be override even though we can create the static method  in the child class but it is aligned with the sub class only.
+
 ## Key Points
 ### 1.Execution Timing:
 Static blocks are executed when the class is first loaded by the JVM. This happens before any static methods or variables are accessed. 
